@@ -1,0 +1,11 @@
+{
+  "name": "Last Line — Field Ops",
+  "short_name": "Last Line",
+  "description": "An offline-ready outpost survival game.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101813",
+  "theme_color": "#101813",
+  "icons": []
+}
